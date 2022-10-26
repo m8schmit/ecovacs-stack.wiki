@@ -40,11 +40,11 @@ to send status update.
 
 ## Messages
 
-# commands and responses
+### commands and responses
 TODO
-# status messages
+### status messages
 TODO
 
-## Events
+### Events
 
-## Error Events
+### Error Events
