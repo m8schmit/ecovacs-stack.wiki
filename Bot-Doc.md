@@ -37,3 +37,14 @@ iot/atr/${command}/${bot_id}/${bot_class}/${bot_resource}/${request_id}/${j /* f
 ```
 
 to send status update.
+
+## Messages
+
+# commands and responses
+TODO
+# status messages
+TODO
+
+## Events
+
+## Error Events
